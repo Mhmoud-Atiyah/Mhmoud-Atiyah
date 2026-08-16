@@ -1,7 +1,7 @@
 <!-- Compact logo -->
 
 <p align="center">
-  <img src="./riwaq-logo.png" alt="Riwaq Logo" width="96"/>
+  <img src="./riwaq_wordmark_logo.png" alt="Riwaq Logo" width="96"/>
 </p>
 
 # 👋 Hi, I'm Mhmoud E. Atiyah
